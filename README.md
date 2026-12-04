@@ -1,6 +1,8 @@
 # Quode Palette Video for Windows
 
-The same dark, fast video player as the Android app - same Rust + Tauri 2 core, same UI, same logo and colours - as a responsive Windows desktop app with an `.exe` installer built by **NSIS (`makensis`)**.
+A fast modern Windows video player.
+
+
 
 <p align="center">
   <img src="docs/Screenshot.png" alt="Quode Palette Screenshot" width="100%">
